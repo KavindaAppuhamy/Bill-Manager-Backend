@@ -15,8 +15,8 @@ const app = express();
 const allowedOrigins = [
   'http://localhost:5173',
   'http://localhost:3000',
-  'https://your-frontend-domain.com', // Replace with your actual domain
-  'https://your-frontend-domain.vercel.app', // If using Vercel
+  'http://localhost:5000',
+  'https://bill-manager-frontend.vercel.app', // If using Vercel
 ];
 
 app.use(cors({
